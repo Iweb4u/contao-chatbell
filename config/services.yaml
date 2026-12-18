@@ -1,0 +1,7 @@
+services:
+    _defaults:
+        autowire: true
+        autoconfigure: true
+
+    Iweb4u\ContaoChatBell\EventListener\ChatBellListener: ~
+    Iweb4u\ContaoChatBell\EventListener\ChatBellLayoutListener: ~
